@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LD Web Lab | Desarrollo Web y Soluciones Digitales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- NAVEGACIÓN -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#inicio" class="logo">
+        <img src="assets/logo.png" alt="LD Web Lab Logo">
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#inicio" class="nav-link">Inicio</a>
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#portafolio" class="nav-link">Proyectos</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+        <a href="#contacto" class="btn btn-primary btn-sm">Solicitar Cotización</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <!-- SECCIÓN HERO -->
+  <section id="inicio" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1>Impulsa tu Presencia Digital con <span>LD Web Lab</span></h1>
+        <p>Desarrollo Web, E-commerce y Soluciones Tecnológicas para el Mercado Mexicano.</p>
+        <div class="hero-buttons">
+          <a href="#contacto" class="btn btn-primary">Empezar Proyecto</a>
+          <a href="#portafolio" class="btn btn-outline">Ver Proyectos</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="assets/hero-illustration.png" alt="Ilustración de desarrollo web LD Web Lab">
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN STACK TECNOLÓGICO -->
+  <section id="stack" class="tech-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge">STACK TECNOLÓGICO</span>
+        <h2>Herramientas con las que construyo</h2>
+        <p>Tecnologías enfocadas en rendimiento, escalabilidad y entrega limpia.</p>
+      </div>
+    </div>
+
+    <div class="tech-marquee reveal" aria-label="Tecnologías que manejo">
+      <div class="tech-track">
+        <!-- Grupo 1 -->
+        <div class="tech-pill">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+          </svg>
+          <span>HTML5</span>
+        </div>
+
+        <div class="tech-pill">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/>
+          </svg>
+          <span>CSS3</span>
+        </div>
+
+        <div class="tech-pill">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+          </svg>
+          <span>JavaScript</span>
+        </div>
+
+        <div class="tech-pill">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/>
+          </svg>
+          <span>Node.js</span>
+        </div>
+
+        <div class="tech-pill">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 8h.01"/><path d="M10 8h.01"/>
+          </svg>
+          <span>Express</span>
+        </div>
+
+        <div class="tech-pill">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+          </svg>
+          <span>Laravel</span>
+        </div>
+
+        <div class="tech-pill">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+          </svg>
+          <span>PostgreSQL</span>
+        </div>
+
+        <div class="tech-pill">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="2.2"/>
+            <ellipse cx="12" cy="12" rx="9.5" ry="4"/>
+            <ellipse cx="12" cy="12" rx="9.5" ry="4" transform="rotate(60 12 12)"/>
+            <ellipse cx="12" cy="12" rx="9.5" ry="4" transform="rotate(120 12 12)"/>
+          </svg>
+          <span>React</span>
+        </div>
+
+        <div class="tech-pill">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 21V9a9 9 0 0 0 9 9"/>
+          </svg>
+          <span>Git & GitHub</span>
+        </div>
+
+        <div class="tech-pill">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/>
+          </svg>
+          <span>Figma</span>
+        </div>
+
+        <div class="tech-pill">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>
+          </svg>
+          <span>Netlify</span>
+        </div>
+
+        <div class="tech-pill" aria-hidden="true">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6.5 11.5C7.5 8 9.8 6.5 13 7c2.2.3 3.2 1.8 4.4 2.6 1.2.8 2.6.9 4.1-.6-1 3.5-3.3 5-6.5 4.5-2.2-.3-3.2-1.8-4.4-2.6-1.2-.8-2.6-.9-4.1.6z"/>
+            <path d="M2.5 16.5C3.5 13 5.8 11.5 9 12c2.2.3 3.2 1.8 4.4 2.6 1.2.8 2.6.9 4.1-.6-1 3.5-3.3 5-6.5 4.5-2.2-.3-3.2-1.8-4.4-2.6-1.2-.8-2.6-.9-4.1.6z"/>
+          </svg>
+          <span>Tailwind CSS</span>
+        </div>
+
+        <!-- Grupo 2 (copia exacta para el bucle continuo) -->
+        <div class="tech-pill" aria-hidden="true">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+          </svg>
+          <span>HTML5</span>
+        </div>
+
+        <div class="tech-pill" aria-hidden="true">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/>
+          </svg>
+          <span>CSS3</span>
+        </div>
+
+        <div class="tech-pill" aria-hidden="true">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+          </svg>
+          <span>JavaScript</span>
+        </div>
+
+        <div class="tech-pill" aria-hidden="true">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/>
+          </svg>
+          <span>Node.js</span>
+        </div>
+
+        <div class="tech-pill" aria-hidden="true">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 8h.01"/><path d="M10 8h.01"/>
+          </svg>
+          <span>Express</span>
+        </div>
+
+        <div class="tech-pill" aria-hidden="true">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+          </svg>
+          <span>Laravel</span>
+        </div>
+
+        <div class="tech-pill" aria-hidden="true">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+          </svg>
+          <span>PostgreSQL</span>
+        </div>
+
+        <div class="tech-pill" aria-hidden="true">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span>Shopify</span>
+        </div>
+
+        <div class="tech-pill" aria-hidden="true">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 21V9a9 9 0 0 0 9 9"/>
+          </svg>
+          <span>Git & GitHub</span>
+        </div>
+
+        <div class="tech-pill" aria-hidden="true">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/>
+          </svg>
+          <span>Figma</span>
+        </div>
+
+        <div class="tech-pill" aria-hidden="true">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>
+          </svg>
+          <span>Netlify</span>
+        </div>
+
+        <div class="tech-pill">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6.5 11.5C7.5 8 9.8 6.5 13 7c2.2.3 3.2 1.8 4.4 2.6 1.2.8 2.6.9 4.1-.6-1 3.5-3.3 5-6.5 4.5-2.2-.3-3.2-1.8-4.4-2.6-1.2-.8-2.6-.9-4.1.6z"/>
+            <path d="M2.5 16.5C3.5 13 5.8 11.5 9 12c2.2.3 3.2 1.8 4.4 2.6 1.2.8 2.6.9 4.1-.6-1 3.5-3.3 5-6.5 4.5-2.2-.3-3.2-1.8-4.4-2.6-1.2-.8-2.6-.9-4.1.6z"/>
+          </svg>
+          <span>Tailwind CSS</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN SERVICIOS -->
+  <section id="servicios" class="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge">SERVICIOS</span>
+        <h2>Soluciones digitales pensadas para tu negocio</h2>
+        <p>Desde tu primera presencia en internet hasta herramientas hechas a la medida.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>
+            </svg>
+          </div>
+          <h3>Sitios Web y Landing Pages</h3>
+          <p>Páginas rápidas, responsivas y diseñadas para presentar tu marca y convertir visitantes en clientes.</p>
+          <a href="#contacto" class="card-link">Cotizar este servicio →</a>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+            </svg>
+          </div>
+          <h3>Tiendas en Línea (E-commerce)</h3>
+          <p>Tiendas listas para vender en línea, fáciles de administrar y adaptadas a tus productos y métodos de pago.</p>
+          <a href="#contacto" class="card-link">Cotizar este servicio →</a>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+            </svg>
+          </div>
+          <h3>Sistemas Web a la Medida</h3>
+          <p>Paneles, inventarios, puntos de venta o flujos internos construidos según cómo opera tu negocio.</p>
+          <a href="#contacto" class="card-link">Cotizar este servicio →</a>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+            </svg>
+          </div>
+          <h3>Soporte, Correo y Optimización</h3>
+          <p>Configuración de correo corporativo, mejoras de velocidad, mantenimiento y ajustes técnicos continuos.</p>
+          <a href="#contacto" class="card-link">Cotizar este servicio →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN PROYECTOS DESTACADOS -->
+  <section id="portafolio" class="featured-projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge">PROYECTOS DESTACADOS</span>
+        <h2>Desarrollos propios y sistemas funcionales en video</h2>
+        <p>Aplicaciones y sitios construidos por mi cuenta para practicar y validar flujos reales de negocio.</p>
+      </div>
+
+      <div class="stack-container">
+        <!-- Card 1 -->
+        <article class="stack-card stack-card--1">
+          <div class="stack-banner stack-banner--red">
+            <div class="stack-banner-left">
+              <div class="stack-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>
+                </svg>
+              </div>
+              <div>
+                <span class="stack-role">PROYECTO PROPIO · FULL STACK</span>
+                <h3 class="stack-title">Refaccionaria Moto — POS & Inventario</h3>
+              </div>
+            </div>
+
+            <div class="stack-media-preview">
+              <video controls muted loop preload="metadata" poster="assets/poster-1.jpg">
+                <source src="assets/demo-pos.mp4" type="video/mp4">
+              </video>
+            </div>
+          </div>
+
+          <div class="stack-body">
+            <div class="stack-meta">
+              <span class="stack-category">PUNTO DE VENTA & CONTROL DE STOCK</span>
+              <span class="stack-date">2026</span>
+            </div>
+
+            <p class="stack-desc">
+              Sistema de punto de venta e inventario enfocado en refaccionarias, con control de existencias, paneles por rol y flujo de venta.
+            </p>
+
+            <div class="stack-highlights">
+              <div class="highlight-item">
+                <span class="check-icon">✓</span>
+                <span>Estructura de inventario con movimientos de entrada/salida y validación de stock.</span>
+              </div>
+              <div class="highlight-item">
+                <span class="check-icon">✓</span>
+                <span>Separación de vistas y permisos para administración y operación en mostrador.</span>
+              </div>
+            </div>
+
+            <div class="stack-tags">
+              <span>Node.js</span>
+              <span>Express</span>
+              <span>PostgreSQL</span>
+              <span>JavaScript</span>
+            </div>
+
+            <div class="stack-footer">
+              <span class="stack-source">PROYECTO PROPIO · DEMO EN VIDEO</span>
+              <div class="stack-actions">
+                <a href="#contacto" class="btn-ghost">Cotizar algo similar</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="stack-card stack-card--2">
+          <div class="stack-banner stack-banner--slate">
+            <div class="stack-banner-left">
+              <div class="stack-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/>
+                </svg>
+              </div>
+              <div>
+                <span class="stack-role">PROYECTO PROPIO · ARQUITECTURA SAAS</span>
+                <h3 class="stack-title">Plataforma Multi-Tenant para Gimnasios</h3>
+              </div>
+            </div>
+
+            <div class="stack-media-preview">
+              <video controls muted loop preload="metadata" poster="assets/poster-2.jpg">
+                <source src="assets/demo-gym.mp4" type="video/mp4">
+              </video>
+            </div>
+          </div>
+
+          <div class="stack-body">
+            <div class="stack-meta">
+              <span class="stack-category">GESTIÓN DE MEMBRESÍAS & PAGOS</span>
+              <span class="stack-date">2026</span>
+            </div>
+
+            <p class="stack-desc">
+              Desarrollo orientado a gestión de gimnasios con separación de datos por organización, control de planes y registro de pagos.
+            </p>
+
+            <div class="stack-highlights">
+              <div class="highlight-item">
+                <span class="check-icon">✓</span>
+                <span>Modelos y consultas pensadas para aislar información entre distintos negocios o sucursales.</span>
+              </div>
+              <div class="highlight-item">
+                <span class="check-icon">✓</span>
+                <span>Seguimiento de socios, planes activos y estados de pago desde un panel web.</span>
+              </div>
+            </div>
+
+            <div class="stack-tags">
+              <span>Laravel</span>
+              <span>PHP</span>
+              <span>PostgreSQL</span>
+              <span>SaaS</span>
+            </div>
+
+            <div class="stack-footer">
+              <span class="stack-source">PROYECTO PROPIO · DEMO EN VIDEO</span>
+              <div class="stack-actions">
+                <a href="#contacto" class="btn-ghost">Cotizar algo similar</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="stack-card stack-card--3">
+          <div class="stack-banner stack-banner--crimson">
+            <div class="stack-banner-left">
+              <div class="stack-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                </svg>
+              </div>
+              <div>
+                <span class="stack-role">PROYECTO PROPIO · E-COMMERCE & UI</span>
+                <h3 class="stack-title">Boutique Online & Catálogo Web</h3>
+              </div>
+            </div>
+
+            <div class="stack-media-preview">
+              <video controls muted loop preload="metadata" poster="assets/poster-3.jpg">
+                <source src="assets/demo-ecommerce.mp4" type="video/mp4">
+              </video>
+            </div>
+          </div>
+
+          <div class="stack-body">
+            <div class="stack-meta">
+              <span class="stack-category">COMERCIO ELECTRÓNICO & INTERFAZ</span>
+              <span class="stack-date">2026</span>
+            </div>
+
+            <p class="stack-desc">
+              Prototipo y desarrollo de tienda en línea con presentación de productos, navegación limpia y diseño adaptable a celular.
+            </p>
+
+            <div class="stack-highlights">
+              <div class="highlight-item">
+                <span class="check-icon">✓</span>
+                <span>Jerarquía visual clara para mostrar productos, detalles y llamadas a la acción.</span>
+              </div>
+              <div class="highlight-item">
+                <span class="check-icon">✓</span>
+                <span>Estructura responsiva lista para adaptarse a distintos catálogos y marcas.</span>
+              </div>
+            </div>
+
+            <div class="stack-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Laravel</span>
+            </div>
+
+            <div class="stack-footer">
+              <span class="stack-source">PROYECTO PROPIO · DEMO EN VIDEO</span>
+              <div class="stack-actions">
+                <a href="#contacto" class="btn-ghost">Cotizar algo similar</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO Y COTIZACIÓN -->
+  <section id="contacto" class="contact">
+    <div class="container contact-box reveal">
+      <span class="badge">CONTACTO</span>
+      <h2>¿Tienes una idea o proyecto en mente?</h2>
+      <p>Cuéntame qué necesitas y armamos una propuesta clara a la medida de tu negocio.</p>
+
+      <form
+        name="cotizacion-ld-web-lab"
+        method="POST"
+        data-netlify="true"
+        class="quote-form"
+        id="quoteForm"
+      >
+        <input type="hidden" name="form-name" value="cotizacion-ld-web-lab">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+          </div>
+
+          <div class="form-group">
+            <label for="contactoCliente">Correo o WhatsApp</label>
+            <input type="text" id="contactoCliente" name="contacto" placeholder="tunombre@correo.com o 33..." required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="interes">Servicio o proyecto de interés</label>
+          <select id="interes" name="interes">
+            <option value="Sitio Web / Landing Page">Sitio Web y Landing Pages</option>
+            <option value="Tienda en Línea (E-commerce)">Tienda en Línea (E-commerce)</option>
+            <option value="Sistema Web a la Medida">Sistema Web a la Medida (POS, Inventario, Paneles)</option>
+            <option value="Soporte, Correo y Optimización">Soporte, Correo y Optimización</option>
+            <option value="Proyecto similar a Refaccionaria Moto POS">Similar a: Refaccionaria Moto — POS & Inventario</option>
+            <option value="Proyecto similar a Plataforma Multi-Tenant">Similar a: Plataforma Multi-Tenant para Gimnasios</option>
+            <option value="Proyecto similar a Boutique Online">Similar a: Boutique Online & Catálogo Web</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="mensaje">Detalles del proyecto</label>
+          <textarea
+            id="mensaje"
+            name="mensaje"
+            rows="4"
+            placeholder="Describe brevemente qué hace tu negocio o qué función necesitas..."
+            required
+          ></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Enviar Solicitud</button>
+          <a
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=ldweblab.contacto@gmail.com&su=Cotizaci%C3%B3n%20%7C%20LD%20Web%20Lab"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline-light"
+          >
+            ldweblab.contacto@gmail.com
+          </a>
+        </div>
+
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 LD Web Lab. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
